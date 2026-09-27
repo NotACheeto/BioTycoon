@@ -1,0 +1,6 @@
+{
+  "name": "BioTycoon: Pixel Health & Human Body Tycoon",
+  "description": "Retro pixel art health tycoon where you cultivate cellular life, construct human body organ systems, treat clinical ailments, and prestige to build a superhuman biome with deep offline progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

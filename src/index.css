@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-pixel: 'Silkscreen', 'Press Start 2P', monospace;
+    --font-arcade: 'Press Start 2P', monospace;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+}
+
+.font-pixel {
+  font-family: var(--font-pixel);
+}
+
+.font-arcade {
+  font-family: var(--font-arcade);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.font-mono-nums {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Pixel art crisp rendering */
+.pixelated {
+  image-rendering: pixelated;
+  image-rendering: -moz-crisp-edges;
+  image-rendering: crisp-edges;
+}
+
+/* Retro Pixel Border styles */
+.pixel-box {
+  box-shadow: 
+    0 -3px 0 0 #0f172a,
+    0 3px 0 0 #0f172a,
+    -3px 0 0 0 #0f172a,
+    3px 0 0 0 #0f172a;
+}
+
+.pixel-box-rose {
+  box-shadow: 
+    0 -2px 0 0 #e11d48,
+    0 2px 0 0 #e11d48,
+    -2px 0 0 0 #e11d48,
+    2px 0 0 0 #e11d48;
+}
+
+.pixel-box-cyan {
+  box-shadow: 
+    0 -2px 0 0 #06b6d4,
+    0 2px 0 0 #06b6d4,
+    -2px 0 0 0 #06b6d4,
+    2px 0 0 0 #06b6d4;
+}
+
+.pixel-box-emerald {
+  box-shadow: 
+    0 -2px 0 0 #10b981,
+    0 2px 0 0 #10b981,
+    -2px 0 0 0 #10b981,
+    2px 0 0 0 #10b981;
+}
+
+/* Scanline CRT overlay */
+.crt-overlay {
+  position: relative;
+}
+
+.crt-overlay::after {
+  content: " ";
+  display: block;
+  position: fixed;
+  top: 0; left: 0; bottom: 0; right: 0;
+  background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.03), rgba(0, 255, 0, 0.01), rgba(0, 0, 255, 0.03));
+  z-index: 99;
+  background-size: 100% 3px, 6px 100%;
+  pointer-events: none;
+  opacity: 0.7;
+}
+
+/* Custom scrollbar for sleek retro feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #090d16;
+}
+::-webkit-scrollbar-thumb {
+  background: #273549;
+  border-radius: 0px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3b82f6;
+}
