@@ -2,6 +2,8 @@
 
 **A retro pixel-art idle tycoon set inside the human body.** Grow cells, build up organ systems, run a hospital and rebirth into a superhuman organism. It plays in the browser and keeps earning while you're away.
 
+**[Play it in your browser →](https://notacheeto.github.io/biotycoon/)**
+
 Built by Benjamin Markway.
 
 ## How it plays
